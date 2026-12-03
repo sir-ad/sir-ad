@@ -22,6 +22,7 @@ that shift is what i like exploring
 
 ## things i tinker with
 
+- [**wren**](https://github.com/sir-ad/wren) — a voice in your mac's notch. hold a key, ask out loud… it answers from your day, dictates into any app, takes live meeting notes. speech stays on your mac **(open source)**
 - [**tetris.codes**](https://github.com/sir-ad/tetris.codes) - a small program between your coding agent and the model. context shrinks on your laptop — six to eight times fewer tokens leave it  **(tetris.codes)**
 - [**nxl**](https://github.com/sir-ad/nxl) — programming language that reduces LLM token consumption by 70% while maintaining full semantic equivalence
 - [**nexus prime**](https://github.com/sir-ad/nexus-prime) — local first control plane for coding agents **(nexus-prime.cfd)**
